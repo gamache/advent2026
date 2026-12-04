@@ -12,14 +12,15 @@ fn read_lines(filename: &str) -> Vec<String> {
 mod day01;
 mod day02;
 mod day03;
+mod day04;
 
 fn main() {
-    // day03::run(&read_lines("inputs/day03-test1.txt"));
-    // day03::run(&read_lines("inputs/day03-test2.txt"));
-    // day03::run(&read_lines("inputs/day03-test3.txt"));
+    day04::run(&read_lines("inputs/day04.txt"));
+    /*
     day03::run(&read_lines("inputs/day03.txt"));
     day02::run(read_to_string("inputs/day02.txt").unwrap());
     day01::run(&read_lines("inputs/day01.txt"));
+    */
 }
 
 #[derive(Hash, PartialEq, Eq, Debug, Clone, Copy)]
